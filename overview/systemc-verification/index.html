@@ -236,23 +236,23 @@
 <h1 id="systemc-for-verification">SystemC for Verification</h1>
 <p>Beyond SystemC’s built-in capabilities for system-level design and modeling, verification extensions are provided to create a scalable verification infrastructure supporting verification at a higher level of abstraction, compatible with industry recognized methodologies such as the Universal Verification Methodology (UVM).</p>
 <p>While the verification needs in SystemC evolve and integration with other languages is more and more frequent, additions to the existing capabilities are required. For example, these additions will also focus on coverage analysis and temporal assertion checking mechanisms and their interfacing and/or integration into the SystemC language. Standardizing these additions is crucial to allow seamless migration of models from the environment of one EDA tool supplier to another. This integration process also includes the analysis and evaluation of interfaces to existing Accellera verification approaches like UVM and their seamless integration into a C/C++ or SystemC-based verification process.</p>
-<h2 id="systemc-verification-library-scv">SystemC Verification Library (SCV)</h2>
-<p>The  SystemC Verification (SCV) library provides a common set of APIs that are used as a basis to verification activities with SystemC, such as generation of values under constraints, transaction recording, etc. These APIs are implemented in all major SystemC simulators available on the market. </p>
-<p>The SystemC Verification Library 2.0.1 was released in December 2017. This release contains an implementation of the verification extensions for Accellera SystemC 2.3.2 and is compatible with IEEE 1666. Examples and support for recent compilers is also included. <a href="https://www.accellera.org/downloads/standards/systemc">The document can be accessed here</a>. NOTE: There is no active development of the SCV library, the implementation is in maintenance mode. </p>
-<p><img style="width:90%" src="/images/uvm-systemc-architecture.svg"></p>
 <h2 id="uvm-in-systemc-uvm-systemc">UVM in SystemC (UVM-SystemC)</h2>
 <p>The UVM-SystemC library provides an implementation of the Universal Verification Methodology (UVM) in SystemC/C++. The UVM-SystemC class library enables the development of scalable and reusable verification collateral for system-level verification and testing. The aim of UVM-SystemC is to be API compatible with UVM in SystemVerilog, to facilitate seamless integration and exchange of Verification IP (VIP) between system-level and IP-level test benches.</p>
 <p>See also: <a href="/overview/uvm-systemc-faq/">UVM-SystemC Frequently Asked Questions</a></p>
-<h3 id="constrained-randomization-library-crave">Constrained Randomization library (CRAVE)</h3>
+<p><img style="width:90%" src="/images/uvm-systemc-architecture.svg"></p>
+<h2 id="constrained-randomization-library-crave">Constrained Randomization library (CRAVE)</h2>
 <p>To introduce constrained randomization features, the external CRAVE library can be used in combination with UVM-SystemC. The syntax of CRAVE has been designed to naturally fit with C++ and SystemC. The CRAVE library includes modern BDD-based and SAT/SMT-based constraint solvers.</p>
-<h3 id="functional-coverage-library-fc4sc">Functional Coverage library (FC4SC)</h3>
+<h2 id="functional-coverage-library-fc4sc">Functional Coverage library (FC4SC)</h2>
 <p>To enable coverage-driven verification, the functional coverage library FC4SC can be used. FC4SC offers declaration of covergroups, bins, and coverpoints to enable type- and instance-based functional coverage. The FC4SC library will store the coverage results in the Unified Coverage Interoperability Standard (UCIS) format, enabling seamless inclusion in various EDA solutions available on the market.    </p>
+<h2 id="systemc-verification-library-scv">SystemC Verification Library (SCV)</h2>
+<p>The SystemC Verification (SCV) library provides a common set of APIs that are used as a basis to verification activities with SystemC, such as generation of values under constraints, transaction recording, etc. These APIs are implemented in all major SystemC simulators available on the market. </p>
+<p>The SystemC Verification Library 2.0.1 was released in December 2017. This release contains an implementation of the verification extensions for Accellera SystemC 2.3.2 and is compatible with IEEE 1666. Examples and support for recent compilers is also included. <a href="https://www.accellera.org/downloads/standards/systemc">The document can be accessed here</a>. NOTE: There is no active development of the SCV library, the implementation is in maintenance mode. </p>
 <h2 id="resources">Resources</h2>
 <ul>
-<li><a href="https://www.accellera.org/images/downloads/standards/systemc/scv-2.0.1.tar.gz">SystemC Verification Library (SCV) 2.0.1 </a></li>
-<li><a href="https://www.accellera.org/images/downloads/drafts-review/uvm-systemc-1.0-beta5.tar.gz">UVM-SystemC Library 1.0-beta5</a></li>
+<li><a href="https://github.com/accellera-official/uvm-systemc">UVM-SystemC Reference Implementation</a></li>
 <li><a href="https://github.com/accellera-official/crave">CRAVE</a></li>
 <li><a href="https://github.com/accellera-official/fc4sc">FC4SC</a></li>
+<li><a href="https://www.accellera.org/images/downloads/standards/systemc/scv-2.0.1.tar.gz">SystemC Verification Library (SCV) 2.0.1 </a></li>
 </ul></div>
 <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
     <div class="navbar-header">
@@ -267,11 +267,19 @@
             
             <li class="nav-item" data-bs-level="1"><a href="#systemc-for-verification" class="nav-link">SystemC for Verification</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#systemc-verification-library-scv" class="nav-link">SystemC Verification Library (SCV)</a>
+            <li class="nav-item" data-bs-level="2"><a href="#uvm-in-systemc-uvm-systemc" class="nav-link">UVM in SystemC (UVM-SystemC)</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#uvm-in-systemc-uvm-systemc" class="nav-link">UVM in SystemC (UVM-SystemC)</a>
+            <li class="nav-item" data-bs-level="2"><a href="#constrained-randomization-library-crave" class="nav-link">Constrained Randomization library (CRAVE)</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#functional-coverage-library-fc4sc" class="nav-link">Functional Coverage library (FC4SC)</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#systemc-verification-library-scv" class="nav-link">SystemC Verification Library (SCV)</a>
               <ul class="nav flex-column">
               </ul>
             </li>
