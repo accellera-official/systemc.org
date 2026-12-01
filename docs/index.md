@@ -4,7 +4,7 @@ toc: false
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <!--<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>-->
   </div>
   <div class="carousel-inner hero">
     <!--<div class="carousel-item active">
@@ -35,7 +35,7 @@ toc: false
           </div>
         </div>
       </div>
-    </div>-->
+    </div>
     <div class="carousel-item active">
       <div class="container col-xxl-8 px-4 py-5">
         <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
@@ -46,12 +46,11 @@ toc: false
             <h1 class="display-5 fw-bold lh-1 mb-3">SystemC Evolution Day</h1>
             <p class="lead">The next SystemC Evolution Day will take place at November 19. The program is available now!</p>
             <a href="/events/sced2026/" target="_blank" class="btn btn-primary btn-lg">Show program</a>
-            <!--<a href="/events/cfp/" target="_blank" class="btn btn-secondary btn-lg">Call for Presentations</a>-->
           </div>
         </div>
       </div>
-    </div>
-    <div class="carousel-item">
+    </div>-->
+    <div class="carousel-item active">
       <div class="container col-xxl-8 px-4 py-5">
         <div class="row flex-lg-row-reverse align-items-center g-5 py-3">
           <div class="col-10 col-sm-8 col-lg-6">
