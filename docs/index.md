@@ -4,7 +4,7 @@ toc: false
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <!--<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>-->
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
   </div>
   <div class="carousel-inner hero">
     <!--<div class="carousel-item active">
@@ -35,22 +35,24 @@ toc: false
           </div>
         </div>
       </div>
-    </div>
+    </div>-->
     <div class="carousel-item active">
       <div class="container col-xxl-8 px-4 py-5">
         <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
           <div class="col-10 col-sm-8 col-lg-6">
-            <a href="/events/sced2026/" target="_blank"><img src="/images/sced.png" class="d-block mx-lg-auto img-fluid" loading="lazy"></a>
+            <a href="https://github.com/accellera-official/systemc-hls/" target="_blank"><img src="/images/systemc.png" class="d-block mx-lg-auto img-fluid" loading="lazy"></a>
           </div>
           <div class="col-lg-6">
-            <h1 class="display-5 fw-bold lh-1 mb-3">SystemC Evolution Day</h1>
-            <p class="lead">The next SystemC Evolution Day will take place at November 19. The program is available now!</p>
-            <a href="/events/sced2026/" target="_blank" class="btn btn-primary btn-lg">Show program</a>
+            <h1 class="display-5 fw-bold lh-1 mb-3">SystemC High-level Synthesis 2.0</h1>
+            <p class="lead">The SystemC Sythesis working group announced the High-level Synthesis Standard 2.0 and Library.
+            Public review period is open until 17 February 2027</p>
+            <a href="https://www.accellera.org/images/downloads/drafts-review/systemc-hls-std-2.0-public-review.pdf" target="_blank" class="btn btn-primary btn-lg">Download HLS 2.0</a>
+            <a href="https://github.com/accellera-official/systemc-hls/" target="_blank" class="btn btn-secondary btn-lg">Visit GitHub</a>
           </div>
         </div>
       </div>
-    </div>-->
-    <div class="carousel-item active">
+    </div>
+    <div class="carousel-item">
       <div class="container col-xxl-8 px-4 py-5">
         <div class="row flex-lg-row-reverse align-items-center g-5 py-3">
           <div class="col-10 col-sm-8 col-lg-6">
